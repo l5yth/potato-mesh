@@ -22,7 +22,7 @@ gem "puma", "~> 8.1"
 gem "prometheus-client"
 gem "kramdown", "~> 2.6"
 gem "kramdown-parser-gfm", "~> 1.1"
-gem "ferrum", "~> 0.20"
+gem "ferrum", "~> 0.21"
 gem "public_suffix", "7.0.5"
 
 group :test do
