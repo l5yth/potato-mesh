@@ -71,7 +71,10 @@ jobs:
         # are not source. The stable toolchain measures no branches (cargo
         # llvm-cov --branch needs nightly). SPEC TC1: the floor is CV1's rule
         # on 5 runs on rustc 1.100.1 (922/1,085 lines), lowered from 85.61.
+        # SPEC TC5: clean first, so the binaries a restored cache holds from
+        # an earlier toolchain never enter the report.
         run: |
+          cargo llvm-cov clean
           cargo llvm-cov --all-features --workspace --ignore-filename-regex '(^|/)tests(/|\.rs$)' --lcov --output-path coverage.lcov --fail-under-lines 84.87
       - name: Upload coverage to Codecov
         if: ${{ !cancelled() }}
