@@ -4,6 +4,7 @@
 # CHANGELOG
 
 ### Fixes
+* CI: the matrix bridge's coverage floor is 84.87% of lines, measured on stable Rust 1.100.1, instead of 85.61% measured on 1.99.1 (SPEC TC1)
 * Docker: `latest` moves to a release only after its smoke test passes and all nine images built; a `workflow_dispatch` run publishes the version tags only; a tag or dispatch version that is not `X.Y.Z` or `X.Y.Z-suffix` fails the image build (SPEC LT1-LT4)
 * Data: the Reticulum host's destinations stay fresh after the ingestor's RNS client forgets them, and a full 32-hex `INGESTOR_NODE_ID` pins the host identity, keeping `rns.transport` listed when nothing on the host announces; while the pinned identity announces no `lxmf` or `nomadnetwork` destination on the host, the ingestor follows the identity announcing the most there, unless two tie (SPEC HI1-HI7)
 * Web: an unauthenticated `POST /api/instances` for a peer on a non-default, closed port can no longer block that peer's federation; a port variant keeps its own fetch cooldown and backoff, separate from the host's default-port endpoint (SPEC PV1)
