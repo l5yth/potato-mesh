@@ -9,5 +9,5 @@ protobuf==7.36.2
 # armv7 images compile cryptography from source with the Rust of the base
 # image's Alpine (3.24: Rust 1.96); a release needing a newer Rust breaks that
 # build (DK-A2), so check its rust-version before bumping.
-cryptography==50.0.2  # UDP transport AES-CTR, MeshCore RX-log advert signatures
+cryptography==51.0.1  # UDP transport AES-CTR, MeshCore RX-log advert signatures
 rns==1.6.1  # Reticulum announce listener (PROTOCOL=reticulum)
