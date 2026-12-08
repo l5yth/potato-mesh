@@ -23,7 +23,7 @@ gem "prometheus-client"
 gem "kramdown", "~> 2.6"
 gem "kramdown-parser-gfm", "~> 1.1"
 gem "ferrum", "~> 0.21"
-gem "public_suffix", "7.0.5"
+gem "public_suffix", "7.1.0"
 
 group :test do
   gem "rspec", "~> 3.12"
