@@ -15,7 +15,7 @@
 source "https://rubygems.org"
 
 gem "sinatra", "~> 4.2"
-gem "erb", "~> 6.0"
+gem "erb", "~> 6.1"
 gem "sqlite3", "~> 2.10"
 gem "rackup", "~> 2.2"
 gem "puma", "~> 8.2"
